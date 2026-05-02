@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HP 15-ac108nt — Teknik Özellikler</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0c10;
+    --bg2: #111418;
+    --bg3: #181c22;
+    --border: #1e2530;
+    --border2: #252d3a;
+    --accent-blue: #0096d6;
+    --accent-red: #cc0000;
+    --accent-green: #22c55e;
+    --accent-orange: #f59e0b;
+    --text: #e8edf5;
+    --text2: #8a97aa;
+    --text3: #5a6577;
+    --card: #13171e;
+    --card2: #161b23;
+    --glow-blue: rgba(0,150,214,0.15);
+    --glow-red: rgba(204,0,0,0.1);
+  }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Background grid */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,150,214,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,150,214,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* HEADER */
+  header {
+    position: relative;
+    z-index: 10;
+    padding: 48px 20px 0;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    background: linear-gradient(180deg, rgba(0,150,214,0.04) 0%, transparent 100%);
+  }
+
+  .hp-logo {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 16px;
+    background: linear-gradient(135deg, #0096d6, #0066aa);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -1px;
+    box-shadow: 0 0 24px rgba(0,150,214,0.4), 0 4px 16px rgba(0,0,0,0.5);
+    animation: pulse-blue 3s ease-in-out infinite;
+  }
+
+  @keyframes pulse-blue {
+    0%, 100% { box-shadow: 0 0 24px rgba(0,150,214,0.4), 0 4px 16px rgba(0,0,0,0.5); }
+    50% { box-shadow: 0 0 40px rgba(0,150,214,0.7), 0 4px 16px rgba(0,0,0,0.5); }
+  }
+
+  .model-tag {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--accent-blue);
+    background: rgba(0,150,214,0.1);
+    border: 1px solid rgba(0,150,214,0.25);
+    border-radius: 4px;
+    padding: 3px 10px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+  }
+
+  h1 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: clamp(28px, 6vw, 52px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    background: linear-gradient(135deg, #ffffff 0%, #8ab4d4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 8px;
+  }
+
+  .subtitle {
+    color: var(--text2);
+    font-size: 13px;
+    font-weight: 300;
+    margin-bottom: 24px;
+    letter-spacing: 0.5px;
+  }
+
+  /* Quick stats bar */
+  .quick-bar {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    border-top: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
+
+  .quick-stat {
+    flex: 1;
+    min-width: 100px;
+    max-width: 160px;
+    padding: 14px 12px;
+    text-align: center;
+    border-right: 1px solid var(--border);
+    position: relative;
+  }
+
+  .quick-stat:last-child { border-right: none; }
+
+  .qs-val {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--accent-blue);
+    display: block;
+    line-height: 1;
+    margin-bottom: 2px;
+  }
+
+  .qs-lbl {
+    font-size: 10px;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+
+  /* MAIN */
+  main {
+    position: relative;
+    z-index: 5;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 28px 16px 48px;
+  }
+
+  /* Section title */
+  .section-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 32px 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  /* SPEC GRID */
+  .spec-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 10px;
+  }
+
+  .spec-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    transition: border-color 0.2s, background 0.2s;
+    animation: fadeUp 0.5s ease both;
+  }
+
+  .spec-card:hover {
+    border-color: var(--border2);
+    background: var(--card2);
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .spec-card:nth-child(1) { animation-delay: 0.05s; }
+  .spec-card:nth-child(2) { animation-delay: 0.10s; }
+  .spec-card:nth-child(3) { animation-delay: 0.15s; }
+  .spec-card:nth-child(4) { animation-delay: 0.20s; }
+  .spec-card:nth-child(5) { animation-delay: 0.25s; }
+  .spec-card:nth-child(6) { animation-delay: 0.30s; }
+
+  .spec-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .spec-icon img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+  }
+
+  .spec-icon.blue { background: rgba(0,150,214,0.08); border-color: rgba(0,150,214,0.2); }
+  .spec-icon.red  { background: rgba(204,0,0,0.08);   border-color: rgba(204,0,0,0.2); }
+  .spec-icon.green{ background: rgba(34,197,94,0.08); border-color: rgba(34,197,94,0.2); }
+  .spec-icon.orange{background: rgba(245,158,11,0.08);border-color: rgba(245,158,11,0.2); }
+  .spec-icon.gray { background: rgba(100,116,139,0.1);border-color: rgba(100,116,139,0.2); }
+
+  .spec-info { flex: 1; min-width: 0; }
+
+  .spec-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--text3);
+    margin-bottom: 3px;
+    font-weight: 500;
+  }
+
+  .spec-value {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.2;
+  }
+
+  .spec-sub {
+    font-size: 11px;
+    color: var(--text2);
+    margin-top: 3px;
+    line-height: 1.4;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 600;
+    padding: 1px 6px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 4px;
+  }
+
+  .badge-blue   { background: rgba(0,150,214,0.15); color: #0096d6; border: 1px solid rgba(0,150,214,0.3); }
+  .badge-green  { background: rgba(34,197,94,0.15);  color: #22c55e; border: 1px solid rgba(34,197,94,0.3); }
+  .badge-orange { background: rgba(245,158,11,0.15); color: #f59e0b; border: 1px solid rgba(245,158,11,0.3); }
+  .badge-red    { background: rgba(204,0,0,0.15);    color: #ff4444; border: 1px solid rgba(204,0,0,0.3); }
+  .badge-gray   { background: rgba(100,116,139,0.15);color: #94a3b8; border: 1px solid rgba(100,116,139,0.3); }
+
+  /* HERO CARD — CPU */
+  .hero-card {
+    background: linear-gradient(135deg, #12171e 0%, #0d1219 100%);
+    border: 1px solid rgba(0,150,214,0.25);
+    border-radius: 14px;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 10px;
+    animation: fadeUp 0.4s ease both;
+  }
+
+  .hero-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #0096d6, transparent);
+  }
+
+  .hero-card-glow {
+    position: absolute;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,150,214,0.1) 0%, transparent 70%);
+    top: -60px; right: -40px;
+    pointer-events: none;
+  }
+
+  .hero-top {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .hero-logo-box {
+    width: 64px; height: 64px;
+    background: #fff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  }
+
+  .hero-logo-box img { width: 50px; height: 50px; object-fit: contain; }
+
+  .hero-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.1;
+  }
+
+  .hero-sub {
+    font-size: 12px;
+    color: var(--accent-blue);
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .cpu-specs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .cpu-stat {
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    text-align: center;
+  }
+
+  .cpu-stat-v {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent-blue);
+    display: block;
+  }
+
+  .cpu-stat-l {
+    font-size: 10px;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+  }
+
+  /* GPU HERO */
+  .hero-card.amd-card {
+    border-color: rgba(204,0,0,0.25);
+  }
+
+  .hero-card.amd-card::before {
+    background: linear-gradient(90deg, transparent, #cc0000, transparent);
+  }
+
+  .hero-card.amd-card .hero-card-glow {
+    background: radial-gradient(circle, rgba(204,0,0,0.1) 0%, transparent 70%);
+  }
+
+  .gpu-specs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .gpu-stat {
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    text-align: center;
+  }
+
+  .gpu-stat-v {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #cc0000;
+    display: block;
+  }
+
+  .gpu-stat-l {
+    font-size: 10px;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+  }
+
+  /* PORT LIST */
+  .port-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 8px;
+  }
+
+  .port-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+    transition: all 0.2s;
+    animation: fadeUp 0.5s ease both;
+  }
+
+  .port-item:hover {
+    border-color: var(--accent-blue);
+    background: rgba(0,150,214,0.04);
+  }
+
+  .port-icon {
+    font-size: 22px;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .port-name {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+    display: block;
+  }
+
+  .port-detail {
+    font-size: 10px;
+    color: var(--text3);
+    display: block;
+    margin-top: 2px;
+  }
+
+  /* INFO BANNER */
+  .info-banner {
+    background: linear-gradient(135deg, rgba(0,150,214,0.06), rgba(0,100,170,0.03));
+    border: 1px solid rgba(0,150,214,0.15);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    animation: fadeUp 0.5s ease both;
+  }
+
+  .info-banner-icon {
+    font-size: 28px;
+    flex-shrink: 0;
+  }
+
+  .info-banner-text strong {
+    display: block;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+
+  .info-banner-text span {
+    font-size: 12px;
+    color: var(--text2);
+  }
+
+  /* UPGRADE SECTION */
+  .upgrade-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  @media (max-width: 500px) {
+    .upgrade-grid { grid-template-columns: 1fr; }
+    .cpu-specs, .gpu-specs { grid-template-columns: 1fr 1fr; }
+    .cpu-specs .cpu-stat:last-child { grid-column: span 2; }
+    .gpu-specs .gpu-stat:last-child { grid-column: span 2; }
+    .quick-stat { min-width: 80px; }
+    .qs-val { font-size: 14px; }
+  }
+
+  .upgrade-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    animation: fadeUp 0.5s ease both;
+  }
+
+  .upgrade-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .upgrade-title span { font-size: 16px; }
+
+  .upgrade-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+  }
+
+  .upgrade-item:last-child { border-bottom: none; padding-bottom: 0; }
+
+  .upgrade-key { color: var(--text2); }
+  .upgrade-val {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--accent-green);
+    font-weight: 700;
+  }
+
+  /* FOOTER */
+  footer {
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 11px;
+    color: var(--text3);
+    background: var(--bg2);
+  }
+
+  footer a { color: var(--accent-blue); text-decoration: none; }
+
+  /* SCROLLBAR */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+
+  /* SVG Icons inline */
+  .svg-intel { color: #0071c5; }
+  .svg-amd { color: #ed1c24; }
+  .svg-realtek { color: #2ecc71; }
+  .svg-sandisk { color: #f5a623; }
+  .svg-hp { color: #0096d6; }
+
+  /* Animated line separator */
+  .anim-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--accent-blue), transparent);
+    margin: 28px 0;
+    animation: lineSlide 2s ease-in-out infinite;
+  }
+
+  @keyframes lineSlide {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+  }
+
+  /* Tooltip-like sub badge */
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 4px;
+    flex-wrap: wrap;
+  }
+
+  .brand-logo {
+    height: 14px;
+    width: auto;
+    object-fit: contain;
+    opacity: 0.85;
+    filter: brightness(1.2);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hp-logo">hp</div>
+  <div class="model-tag">N9T17EA · MODEL: 15-AC108NT</div>
+  <h1>HP Pavilion 15</h1>
+  <p class="subtitle">HP Pavilion 15-ac108nt · Teknik Özellik Sayfası</p>
+
+  <div class="quick-bar">
+    <div class="quick-stat">
+      <span class="qs-val">i5</span>
+      <span class="qs-lbl">5200U</span>
+    </div>
+    <div class="quick-stat">
+      <span class="qs-val">4 GB</span>
+      <span class="qs-lbl">RAM</span>
+    </div>
+    <div class="quick-stat">
+      <span class="qs-val">240 GB</span>
+      <span class="qs-lbl">SSD</span>
+    </div>
+    <div class="quick-stat">
+      <span class="qs-val">R5</span>
+      <span class="qs-lbl">M330 GPU</span>
+    </div>
+    <div class="quick-stat">
+      <span class="qs-val">15.6"</span>
+      <span class="qs-lbl">Ekran</span>
+    </div>
+    <div class="quick-stat">
+      <span class="qs-val">2.19</span>
+      <span class="qs-lbl">kg</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== CPU ===== -->
+  <p class="section-title">İşlemci (CPU)</p>
+
+  <div class="hero-card">
+    <div class="hero-card-glow"></div>
+    <div class="hero-top">
+      <div class="hero-logo-box">
+        <!-- Intel Logo SVG -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 32" width="50" height="20">
+          <text y="24" font-family="Arial Black, Arial" font-weight="900" font-size="26" fill="#0071c5">intel</text>
+        </svg>
+      </div>
+      <div>
+        <div class="hero-title">Intel Core i5-5200U</div>
+        <div class="hero-sub">5. Nesil · Broadwell · BGA1168</div>
+        <div class="brand-row">
+          <span class="badge badge-blue">5. Nesil</span>
+          <span class="badge badge-gray">Broadwell</span>
+          <span class="badge badge-green">14nm</span>
+        </div>
+      </div>
+    </div>
+    <div class="cpu-specs">
+      <div class="cpu-stat">
+        <span class="cpu-stat-v">2.2</span>
+        <span class="cpu-stat-l">GHz Baz</span>
+      </div>
+      <div class="cpu-stat">
+        <span class="cpu-stat-v">2.7</span>
+        <span class="cpu-stat-l">GHz Turbo</span>
+      </div>
+      <div class="cpu-stat">
+        <span class="cpu-stat-v">2/4</span>
+        <span class="cpu-stat-l">Çekirdek/İş Parçacığı</span>
+      </div>
+      <div class="cpu-stat">
+        <span class="cpu-stat-v">3 MB</span>
+        <span class="cpu-stat-l">L3 Önbellek</span>
+      </div>
+      <div class="cpu-stat">
+        <span class="cpu-stat-v">15W</span>
+        <span class="cpu-stat-l">TDP</span>
+      </div>
+      <div class="cpu-stat">
+        <span class="cpu-stat-v">HD 5500</span>
+        <span class="cpu-stat-l">iGPU</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== GPU ===== -->
+  <p class="section-title">Ekran Kartı (GPU)</p>
+
+  <div class="hero-card amd-card" style="animation-delay:0.1s">
+    <div class="hero-card-glow"></div>
+    <div class="hero-top">
+      <div class="hero-logo-box" style="background:#1a1a1a;">
+        <!-- AMD Logo SVG -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 30" width="50" height="18">
+          <text y="23" font-family="Arial Black, Arial" font-weight="900" font-size="24" fill="#ed1c24">AMD</text>
+        </svg>
+      </div>
+      <div>
+        <div class="hero-title">AMD Radeon R5 M330</div>
+        <div class="hero-sub" style="color:#cc0000;">GCN 1.0 · Cape Verde · 28nm</div>
+        <div class="brand-row">
+          <span class="badge badge-red">Dedicated GPU</span>
+          <span class="badge badge-orange">DDR3 VRAM</span>
+        </div>
+      </div>
+    </div>
+    <div class="gpu-specs">
+      <div class="gpu-stat">
+        <span class="gpu-stat-v">2 GB</span>
+        <span class="gpu-stat-l">Ekran Belleği</span>
+      </div>
+      <div class="gpu-stat">
+        <span class="gpu-stat-v">DDR3</span>
+        <span class="gpu-stat-l">Bellek Tipi</span>
+      </div>
+      <div class="gpu-stat">
+        <span class="gpu-stat-v">384</span>
+        <span class="gpu-stat-l">Shader Birimi</span>
+      </div>
+      <div class="gpu-stat">
+        <span class="gpu-stat-v">64-bit</span>
+        <span class="gpu-stat-l">Bellek Yolu</span>
+      </div>
+      <div class="gpu-stat">
+        <span class="gpu-stat-v">28nm</span>
+        <span class="gpu-stat-l">Üretim Süreci</span>
+      </div>
+      <div class="gpu-stat">
+        <span class="gpu-stat-v">DirectX 11</span>
+        <span class="gpu-stat-l">API Desteği</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dual GPU note -->
+  <div class="info-banner" style="animation-delay:0.15s">
+    <div class="info-banner-icon">🔀</div>
+    <div class="info-banner-text">
+      <strong>Dual GPU — AMD Enduro Teknolojisi</strong>
+      <span>Bu notebook, Intel HD Graphics 5500 (entegre) ve AMD Radeon R5 M330 (ayrık) ekran kartlarını dinamik olarak yönetir. Yük altında otomatik ayrık GPU'ya geçiş yapar, pil tasarrufu modunda entegre GPU kullanır.</span>
+    </div>
+  </div>
+
+  <!-- ===== RAM ===== -->
+  <p class="section-title">Bellek (RAM)</p>
+  <div class="spec-grid">
+    <div class="spec-card">
+      <div class="spec-icon blue">💾</div>
+      <div class="spec-info">
+        <div class="spec-label">Kapasite</div>
+        <div class="spec-value">4 GB DDR3L</div>
+        <div class="spec-sub">1600 MHz · 1.35V Low Voltage</div>
+        <span class="badge badge-blue">Yükseltilmiş</span>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon gray">🔌</div>
+      <div class="spec-info">
+        <div class="spec-label">RAM Konfigürasyonu</div>
+        <div class="spec-value">SO-DIMM</div>
+        <div class="spec-sub">2 yuva mevcut · Maks. 16 GB destekler</div>
+        <span class="badge badge-green">Genişletilebilir</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== DEPOLAMA ===== -->
+  <p class="section-title">Depolama</p>
+
+  <div class="spec-grid">
+    <div class="spec-card" style="border-color:rgba(245,158,11,0.25);">
+      <div class="spec-icon orange">
+        <!-- SanDisk-like icon -->
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="28" height="28" rx="6" fill="#f5a623" opacity="0.15"/>
+          <text x="4" y="20" font-family="Arial" font-weight="900" font-size="9" fill="#f5a623">SD</text>
+        </svg>
+      </div>
+      <div class="spec-info">
+        <div class="spec-label">SSD — SanDisk</div>
+        <div class="spec-value">SanDisk SSD Plus 240 GB</div>
+        <div class="spec-sub">SATA III · 6 Gbps · 2.5"</div>
+        <div class="brand-row">
+          <span class="badge badge-orange">SanDisk</span>
+          <span class="badge badge-green">530 MB/s Okuma</span>
+        </div>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon green">📊</div>
+      <div class="spec-info">
+        <div class="spec-label">SSD Performansı</div>
+        <div class="spec-value">SATA SSD</div>
+        <div class="spec-sub">Sıralı Okuma: ~530 MB/s<br>Sıralı Yazma: ~440 MB/s</div>
+        <span class="badge badge-green">HDD'den 5-6x Hızlı</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== EKRAN ===== -->
+  <p class="section-title">Ekran</p>
+  <div class="spec-grid">
+    <div class="spec-card">
+      <div class="spec-icon blue">🖥️</div>
+      <div class="spec-info">
+        <div class="spec-label">Panel</div>
+        <div class="spec-value">15.6" HD TN</div>
+        <div class="spec-sub">1366 × 768 piksel · LED arka aydınlatma · BrightView</div>
+        <span class="badge badge-blue">HD Ready</span>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon gray">📐</div>
+      <div class="spec-info">
+        <div class="spec-label">Ekran Özellikleri</div>
+        <div class="spec-value">~100 PPI</div>
+        <div class="spec-sub">16:9 En-Boy Oranı · Anti-glare olmayan · WLED</div>
+        <span class="badge badge-gray">TN Panel</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== AG / WIRELESS ===== -->
+  <p class="section-title">Ağ & Kablosuz Bağlantı</p>
+  <div class="spec-grid">
+    <div class="spec-card">
+      <div class="spec-icon green">
+        <!-- Realtek icon -->
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <rect width="28" height="28" rx="6" fill="#22c55e" opacity="0.15"/>
+          <text x="2" y="19" font-family="Arial" font-weight="900" font-size="8" fill="#22c55e">RTK</text>
+        </svg>
+      </div>
+      <div class="spec-info">
+        <div class="spec-label">Ethernet — Realtek</div>
+        <div class="spec-value">Realtek RTL8100</div>
+        <div class="spec-sub">10/100 Fast Ethernet · RJ-45</div>
+        <div class="brand-row">
+          <span class="badge badge-green">Realtek</span>
+          <span class="badge badge-gray">100 Mbps</span>
+        </div>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon blue">📶</div>
+      <div class="spec-info">
+        <div class="spec-label">Wi-Fi</div>
+        <div class="spec-value">802.11 b/g/n</div>
+        <div class="spec-sub">2.4 GHz · Wi-Fi 4 · Miracast Desteği</div>
+        <span class="badge badge-blue">Wi-Fi 4</span>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon blue">🔵</div>
+      <div class="spec-info">
+        <div class="spec-label">Bluetooth</div>
+        <div class="spec-value">Bluetooth 4.0</div>
+        <div class="spec-sub">Entegre modül · Kablosuz çevre birimi desteği</div>
+        <span class="badge badge-blue">BT 4.0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SES ===== -->
+  <p class="section-title">Ses Sistemi</p>
+  <div class="spec-grid">
+    <div class="spec-card">
+      <div class="spec-icon green">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <rect width="28" height="28" rx="6" fill="#22c55e" opacity="0.15"/>
+          <text x="1" y="20" font-family="Arial" font-weight="900" font-size="8" fill="#22c55e">RTK</text>
+        </svg>
+      </div>
+      <div class="spec-info">
+        <div class="spec-label">Ses Çipi — Realtek</div>
+        <div class="spec-value">Realtek ALC282</div>
+        <div class="spec-sub">HD Ses · Stereo hoparlör · 3.5mm combo jack</div>
+        <div class="brand-row">
+          <span class="badge badge-green">Realtek</span>
+          <span class="badge badge-gray">HD Audio</span>
+        </div>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon gray">🎙️</div>
+      <div class="spec-info">
+        <div class="spec-label">Mikrofon & Kamera</div>
+        <div class="spec-value">HP TrueVision HD</div>
+        <div class="spec-sub">720p dahili kamera · Tek dijital mikrofon</div>
+        <div class="brand-row">
+          <span class="badge badge-blue">HP TrueVision</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PORTLAR ===== -->
+  <p class="section-title">Bağlantı Noktaları & Arayüzler</p>
+  <div class="port-grid">
+    <div class="port-item">
+      <span class="port-icon">🔌</span>
+      <span class="port-name">USB 3.0</span>
+      <span class="port-detail">× 1 adet</span>
+    </div>
+    <div class="port-item">
+      <span class="port-icon">🔌</span>
+      <span class="port-name">USB 2.0</span>
+      <span class="port-detail">× 2 adet</span>
+    </div>
+    <div class="port-item">
+      <span class="port-icon">📺</span>
+      <span class="port-name">HDMI</span>
+      <span class="port-detail">Tam boy çıkış</span>
+    </div>
+    <div class="port-item">
+      <span class="port-icon">🔊</span>
+      <span class="port-name">3.5mm Jack</span>
+      <span class="port-detail">Combo kulaklık/mic</span>
+    </div>
+    <div class="port-item">
+      <span class="port-icon">🃏</span>
+      <span class="port-name">SD Kart</span>
+      <span class="port-detail">SD/MMC okuyucu</span>
+    </div>
+    <div class="port-item">
+      <span class="port-icon">💿</span>
+      <span class="port-name">DVD-RW</span>
+      <span class="port-detail">SuperMulti sürücü</span>
+    </div>
+    <div class="port-item">
+      <span class="port-icon">🌐</span>
+      <span class="port-name">RJ-45</span>
+      <span class="port-detail">Ethernet portu</span>
+    </div>
+    <div class="port-item">
+      <span class="port-icon">⚡</span>
+      <span class="port-name">DC Jack</span>
+      <span class="port-detail">65W güç adaptörü</span>
+    </div>
+  </div>
+
+  <!-- ===== GİRİŞ AYGITLARI ===== -->
+  <p class="section-title">Giriş Aygıtları</p>
+  <div class="spec-grid">
+    <div class="spec-card">
+      <div class="spec-icon gray">⌨️</div>
+      <div class="spec-info">
+        <div class="spec-label">Klavye</div>
+        <div class="spec-value">Full-size Sayısal Tuş Takımlı</div>
+        <div class="spec-sub">HP tam boyutlu klavye · Sayısal tuş takımı dahil</div>
+        <span class="badge badge-gray">Numpad ✓</span>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon gray">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <rect width="28" height="28" rx="6" fill="#64748b" opacity="0.15"/>
+          <text x="1" y="19" font-family="Arial" font-weight="900" font-size="7" fill="#94a3b8">SYN</text>
+        </svg>
+      </div>
+      <div class="spec-info">
+        <div class="spec-label">Touchpad — Synaptics</div>
+        <div class="spec-value">Synaptics PS/2</div>
+        <div class="spec-sub">Çok parmak hareketi desteği · ClickPad tasarımı</div>
+        <div class="brand-row">
+          <span class="badge badge-gray">Synaptics</span>
+          <span class="badge badge-blue">Multi-touch</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PİL ===== -->
+  <p class="section-title">Pil & Güç</p>
+  <div class="spec-grid">
+    <div class="spec-card">
+      <div class="spec-icon orange">🔋</div>
+      <div class="spec-info">
+        <div class="spec-label">Pil</div>
+        <div class="spec-value">4 Hücreli Li-ion</div>
+        <div class="spec-sub">~2200 mAh · Çıkarılabilir pil tasarımı</div>
+        <span class="badge badge-orange">Çıkarılabilir</span>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon blue">⚡</div>
+      <div class="spec-info">
+        <div class="spec-label">Güç Adaptörü</div>
+        <div class="spec-value">65W AC Adaptör</div>
+        <div class="spec-sub">19.5V · 3.33A · Üç iğneli priz</div>
+        <span class="badge badge-gray">65W</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== KASA & TASARIM ===== -->
+  <p class="section-title">Kasa & Fiziksel Özellikler</p>
+  <div class="spec-grid">
+    <div class="spec-card">
+      <div class="spec-icon gray">📐</div>
+      <div class="spec-info">
+        <div class="spec-label">Boyutlar</div>
+        <div class="spec-value">384 × 255 × 24 mm</div>
+        <div class="spec-sub">Geniş profil · 15.6" form faktörü</div>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon gray">⚖️</div>
+      <div class="spec-info">
+        <div class="spec-label">Ağırlık</div>
+        <div class="spec-value">2.19 kg</div>
+        <div class="spec-sub">Pil dahil · Gri/Siyah kasa rengi</div>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon blue">🖥️</div>
+      <div class="spec-info">
+        <div class="spec-label">İşletim Sistemi</div>
+        <div class="spec-value">Windows 10 Home</div>
+        <div class="spec-sub">64-bit · Windows 11 güncellemesi yapılabilir</div>
+        <span class="badge badge-blue">64-bit</span>
+      </div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-icon green">✅</div>
+      <div class="spec-info">
+        <div class="spec-label">Sertifikalar</div>
+        <div class="spec-value">ENERGY STAR</div>
+        <div class="spec-sub">Enerji tasarruflu tasarım · N9T17EA ürün kodu</div>
+        <span class="badge badge-green">Energy Star</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== YÜKSELTME ===== -->
+  <div class="anim-line"></div>
+  <p class="section-title">Yapılan Yükseltmeler</p>
+  <div class="upgrade-grid">
+    <div class="upgrade-card">
+      <div class="upgrade-title"><span>💾</span> RAM Yükseltme</div>
+      <div class="upgrade-item">
+        <span class="upgrade-key">Orijinal RAM</span>
+        <span class="upgrade-val">4 GB DDR3L</span>
+      </div>
+      <div class="upgrade-item">
+        <span class="upgrade-key">Mevcut RAM</span>
+        <span class="upgrade-val">4 GB DDR3L</span>
+      </div>
+      <div class="upgrade-item">
+        <span class="upgrade-key">Maks. Kapasite</span>
+        <span class="upgrade-val">16 GB</span>
+      </div>
+      <div class="upgrade-item">
+        <span class="upgrade-key">Yuva Sayısı</span>
+        <span class="upgrade-val">2x SO-DIMM</span>
+      </div>
+    </div>
+    <div class="upgrade-card">
+      <div class="upgrade-title"><span>⚡</span> SSD Yükseltme</div>
+      <div class="upgrade-item">
+        <span class="upgrade-key">Orijinal Disk</span>
+        <span class="upgrade-val">500 GB HDD</span>
+      </div>
+      <div class="upgrade-item">
+        <span class="upgrade-key">Mevcut Disk</span>
+        <span class="upgrade-val">SanDisk 240GB</span>
+      </div>
+      <div class="upgrade-item">
+        <span class="upgrade-key">Tip</span>
+        <span class="upgrade-val">SATA III SSD</span>
+      </div>
+      <div class="upgrade-item">
+        <span class="upgrade-key">Okuma Hızı</span>
+        <span class="upgrade-val">~530 MB/s</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== TAM SPEC TABLOSU ===== -->
+  <div class="anim-line" style="animation-delay:1s"></div>
+  <p class="section-title">Tam Teknik Özellik Tablosu</p>
+  <div style="background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;animation:fadeUp 0.5s ease both;">
+    <table style="width:100%;border-collapse:collapse;">
+      <tbody>
+        <tr style="background:rgba(0,150,214,0.06);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;width:40%;border-bottom:1px solid var(--border);font-weight:600;">Model No</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);font-family:'JetBrains Mono',monospace;">HP 15-ac108nt (N9T17EA)</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">İşlemci</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">Intel Core i5-5200U @ 2.2 GHz (Turbo 2.7 GHz)</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Çekirdek / İş Parçacığı</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">2 Çekirdek / 4 İş Parçacığı</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Entegre GPU</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">Intel HD Graphics 5500</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Ayrık GPU</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">AMD Radeon R5 M330 — 2 GB DDR3</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">RAM</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">4 GB DDR3L 1600 MHz SO-DIMM</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Depolama (Yükseltilmiş)</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">SanDisk SSD Plus 240 GB SATA III</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Ekran</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">15.6" HD 1366×768 LED BrightView</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Ethernet</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">Realtek RTL8100 — 10/100 Mbps</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Wi-Fi</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">802.11 b/g/n — 2.4 GHz + Miracast</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Bluetooth</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">Bluetooth 4.0</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Ses Çipi</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">Realtek ALC282 — HD Audio</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Touchpad</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">Synaptics PS/2 — Multi-touch</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Kamera</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">HP TrueVision HD — 720p dahili</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">USB Portları</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">1× USB 3.0 + 2× USB 2.0</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Video Çıkışı</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">HDMI 1.4</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Optik Sürücü</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">SuperMulti DVD-RW</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Kart Okuyucu</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">SD / MMC</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Pil</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">4 Hücreli Li-ion — Çıkarılabilir</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Güç Adaptörü</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">65W — 19.5V / 3.33A</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">İşletim Sistemi</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">Windows 10 Home 64-bit</td>
+        </tr>
+        <tr>
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid var(--border);font-weight:600;">Boyutlar</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border);">384 × 255 × 24 mm</td>
+        </tr>
+        <tr style="background:rgba(0,0,0,0.15);">
+          <td style="padding:11px 16px;font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:0.8px;font-weight:600;">Ağırlık</td>
+          <td style="padding:11px 16px;font-size:13px;color:var(--text);">~2.19 kg</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ===== MARKA LOGOLARI ===== -->
+  <div class="anim-line" style="animation-delay:1.5s"></div>
+  <p class="section-title">Bileşen Üreticileri</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:10px;">
+
+    <!-- Intel -->
+    <div style="background:var(--card);border:1px solid rgba(0,113,197,0.3);border-radius:10px;padding:16px 24px;text-align:center;min-width:130px;animation:fadeUp 0.5s ease both;">
+      <div style="margin-bottom:6px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" width="80" height="26">
+          <text y="30" font-family="Arial Black" font-weight="900" font-size="34" fill="#0071c5">intel</text>
+        </svg>
+      </div>
+      <div style="font-size:10px;color:var(--text3);">İşlemci + iGPU</div>
+    </div>
+
+    <!-- AMD -->
+    <div style="background:var(--card);border:1px solid rgba(237,28,36,0.3);border-radius:10px;padding:16px 24px;text-align:center;min-width:130px;animation:fadeUp 0.5s ease 0.05s both;">
+      <div style="margin-bottom:6px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 40" width="70" height="26">
+          <text y="30" font-family="Arial Black" font-weight="900" font-size="32" fill="#ed1c24">AMD</text>
+        </svg>
+      </div>
+      <div style="font-size:10px;color:var(--text3);">Ayrık Ekran Kartı</div>
+    </div>
+
+    <!-- SanDisk -->
+    <div style="background:var(--card);border:1px solid rgba(245,166,35,0.3);border-radius:10px;padding:16px 24px;text-align:center;min-width:130px;animation:fadeUp 0.5s ease 0.10s both;">
+      <div style="margin-bottom:6px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" width="90" height="26">
+          <text y="28" font-family="Arial Black" font-weight="900" font-size="20" fill="#f5a623">SanDisk</text>
+        </svg>
+      </div>
+      <div style="font-size:10px;color:var(--text3);">SSD Depolama</div>
+    </div>
+
+    <!-- Realtek -->
+    <div style="background:var(--card);border:1px solid rgba(34,197,94,0.3);border-radius:10px;padding:16px 24px;text-align:center;min-width:130px;animation:fadeUp 0.5s ease 0.15s both;">
+      <div style="margin-bottom:6px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" width="90" height="26">
+          <text y="28" font-family="Arial Black" font-weight="900" font-size="18" fill="#22c55e">Realtek</text>
+        </svg>
+      </div>
+      <div style="font-size:10px;color:var(--text3);">Ses + Ethernet</div>
+    </div>
+
+    <!-- Synaptics -->
+    <div style="background:var(--card);border:1px solid rgba(100,116,139,0.3);border-radius:10px;padding:16px 24px;text-align:center;min-width:130px;animation:fadeUp 0.5s ease 0.20s both;">
+      <div style="margin-bottom:6px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" width="100" height="26">
+          <text y="28" font-family="Arial" font-weight="900" font-size="16" fill="#94a3b8">Synaptics</text>
+        </svg>
+      </div>
+      <div style="font-size:10px;color:var(--text3);">Touchpad</div>
+    </div>
+
+    <!-- HP -->
+    <div style="background:var(--card);border:1px solid rgba(0,150,214,0.3);border-radius:10px;padding:16px 24px;text-align:center;min-width:130px;animation:fadeUp 0.5s ease 0.25s both;">
+      <div style="margin-bottom:6px;display:flex;justify-content:center;">
+        <div style="width:36px;height:36px;background:linear-gradient(135deg,#0096d6,#0066aa);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'Rajdhani',sans-serif;font-weight:700;font-size:18px;color:#fff;letter-spacing:-1px;">hp</div>
+      </div>
+      <div style="font-size:10px;color:var(--text3);">Notebook Üreticisi</div>
+    </div>
+
+  </div>
+
+</main>
+
+<footer>
+  <div style="margin-bottom:6px;font-size:12px;color:var(--text2);">
+    <strong style="color:var(--text);">HP Pavilion 15-ac108nt</strong> · N9T17EA
+  </div>
+  <div style="font-size:11px;color:var(--text3);">
+    Üretim yılı: 2015 · Platform: Intel Broadwell + AMD Radeon R5 M330
+    <br>
+    Bu sayfa, cihazın teknik özelliklerini belgelemek amacıyla oluşturulmuştur.
+  </div>
+</footer>
+
+</body>
+</html>
